@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.3",
   "aarch64-darwin": {
-    "url": "https://github.com/libracoder/kiri/releases/download/v0.2.1/Kiri-0.2.1-arm64.tar.gz",
-    "hash": "sha256-e+HCiwjy50rC70+JcqPalR+JpONfEKRh3Oyw+tm5SvI="
+    "url": "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-arm64.tar.gz",
+    "hash": "sha256-Uw4Mji7dv0M1JVZwxA8fyJ3g+Y49mUa4YTLyKgIqlQA="
   },
   "x86_64-darwin": {
-    "url": "https://github.com/libracoder/kiri/releases/download/v0.2.1/Kiri-0.2.1-x86_64.tar.gz",
-    "hash": "sha256-My0xO6WbKTmwvHaptVrDD2g1N6NOamUlZcfDn4S0Igk="
+    "url": "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-x86_64.tar.gz",
+    "hash": "sha256-B0ynvyQ/B/vpAbxNFpaYmMyk8qqLB5azDyfIh72+4jo="
   }
 }
