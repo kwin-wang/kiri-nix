@@ -36,7 +36,7 @@ jobs:
         run: |
           nix build .#kiri -L
           codesign --verify --deep --strict result/Applications/Kiri.app
-          result/bin/kiri version
+          result/bin/kiri --version
 
       - name: Commit
         if: steps.update.outputs.changed == 'true'
